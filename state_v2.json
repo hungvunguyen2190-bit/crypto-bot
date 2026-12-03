@@ -3,5 +3,7 @@
   "riskBudget": 0,
   "positions": {},
   "lastDailyReportDate": "2026-11-26",
-  "btcBuyZonesHit": {}
+  "btcBuyZonesHit": {
+    "Z1_55200": "2026-12-03T17:57:37.049Z"
+  }
 }
