@@ -1,14 +1,7 @@
 {
-  "regime": "CAUTION",
-  "riskBudget": 0.5,
-  "positions": {
-    "BTCUSDT": {
-      "weight": 0.5,
-      "entryPrice": 51128.1,
-      "peakClose": 51128.1,
-      "updatedTs": 1798695621113
-    }
-  },
+  "regime": "BEAR_SHIELD",
+  "riskBudget": 0,
+  "positions": {},
   "lastDailyReportDate": "2026-12-24",
   "btcBuyZonesHit": {
     "Z1_55200": "2026-12-03T17:57:37.049Z",
